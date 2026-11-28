@@ -1,6 +1,6 @@
 # Presentations
 
-A collection of presentations on concepts from my studies in business analytics, with a focus on data science and AI. Each presentation breaks down a concept, explains how it works and shows where it matters in practice.
+A collection of slide decks on concepts from my studies in business analytics, with a focus on data science and AI. Each presentation breaks down a concept, explains how it works and shows where it matters in practice.
 
 
 | Topic | File |
